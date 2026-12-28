@@ -1,0 +1,14 @@
+# Pixi environments and local build outputs
+/.pixi/*
+!/.pixi/config.toml
+
+# Mojo compiler and debugger artifacts
+.mojo_cache/
+*.mojoc
+*.dSYM/
+
+# Rust reference build outputs
+/reference/target/
+
+# macOS metadata
+.DS_Store
